@@ -1,0 +1,22 @@
+// nesting for
+
+document.write("here is a for loop <br>");
+
+out : for (var i = 0; i <= 10; i++) {
+    document.writeln("the value of i is " + i)
+    document.write("<br>");
+
+    // execute this code 10 times
+
+    for (var j = 0; j < length; j++) {
+        document.writeln("the value of j is " + i)
+        document.write("<br>");
+        do {
+            j++;
+            break out;
+            //continue;
+        } while (j + 1 == 2);
+
+    }
+
+}
