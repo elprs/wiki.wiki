@@ -10,3 +10,4 @@
 * [JavaScript : working with XML](https://github.com/elprs/wiki/wiki/JavaScript-:-working-with-XML)
 * [JavaScript : try catch](https://github.com/elprs/wiki/wiki/JavaScript-:-try-catch)
 * [JavaScript : throw statement](https://github.com/elprs/wiki/wiki/JavaScript-:-throw-statement)
+* [JavaScript : timers](https://github.com/elprs/wiki/wiki/JavaScript-:-timers)
