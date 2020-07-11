@@ -1,0 +1,21 @@
+// debugging with the Stack
+
+
+function traceIt() {
+    try {
+        throw new Error("error");
+    }
+    catch (e) {
+        alert(e.stack);
+    }
+}
+
+function b() {
+    traceIt();
+}
+
+function a() {
+    b(3, 4, "\n\n", undefined, {});
+}
+
+a("first call, first argument");
