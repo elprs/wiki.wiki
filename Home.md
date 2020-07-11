@@ -5,20 +5,20 @@ This is a library for solved problems and sort-cuts to modular code.
 
 ### Front-End
 * [JavaScript](https://github.com/elprs/wiki/wiki/JavaScript)
-* ## JQuery
-* ## Angular
-* ## HTML
-* ## CSS
-* ## Bootstrap
+* JQuery
+* Angular
+* HTML
+* CSS
+* Bootstrap
 
 ***
 
 ### Back-end
-* ## C#
-* ## SQL
+* C#
+* SQL
 
 ***
 
 ### HowTo General
-* ## [set up wiki](https://openclassrooms.com/en/courses/3975796-contribute-to-open-source-on-github/3985031-learn-the-markdown-language)
+* [set up wiki](https://openclassrooms.com/en/courses/3975796-contribute-to-open-source-on-github/3985031-learn-the-markdown-language)
 
