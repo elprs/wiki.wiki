@@ -1,1 +1,1 @@
-* test
+* JavaScript - string formating
