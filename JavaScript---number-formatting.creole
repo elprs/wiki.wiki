@@ -1,0 +1,25 @@
+// learn about number formatting
+
+var myNum = 123.45677789;
+var myNum2digits = myNum.toFixed(2);
+document.writeln("This is the result of the toFixed method  " + myNum2digits + "<br>");
+
+// without a parameter it gives me back a string
+
+var precision1 = myNum.toPrecision();
+document.writeln("This is the result of the precision() method  " + precision1 + "<br>");
+
+// scientific notation
+
+var precision2 = myNum.toPrecision(2);
+document.writeln("This is the result of the precision(2) method  " + precision2 + "<br>");
+
+//gives the first 3
+
+var precision3 = myNum.toPrecision(3);
+document.writeln("This is the result of the precision(2) method  " + precision3 + "<br>");
+
+// this runs regarding the place it runs on 
+
+var localString = myNum.toLocaleString();
+document.writeln("This is the result of the localString method  " + localString + "<br>");
