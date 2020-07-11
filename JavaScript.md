@@ -6,4 +6,5 @@
 * [JavaScript : math objects](https://github.com/elprs/wiki/wiki/JavaScript-:-math-objects)
 * [JavaScript : dates](https://github.com/elprs/wiki/wiki/JavaScript-:-dates)
 * [JavaScript : nesting for](https://github.com/elprs/wiki/wiki/JavaScript-:-nesting-for)
+* [JavaScript : boolean object](https://github.com/elprs/wiki/wiki/JavaScript-:-boolean-object)
 * [JavaScript : working with XML](https://github.com/elprs/wiki/wiki/JavaScript-:-working-with-XML)
