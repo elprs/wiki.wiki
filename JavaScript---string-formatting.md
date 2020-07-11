@@ -1,6 +1,6 @@
-`// learn about string formatting
+// learn about string formatting
 
-var str = "          Hello world";
+`var str = "          Hello world";
 
 var a = str.toLowerCase();
 document.writeln("This is the result of the toLower Method method  " + a + "<br>");
