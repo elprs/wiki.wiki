@@ -1,13 +1,15 @@
 // learn about string processing
 
 // case 1 :  create substring
+
 var str = "Hello world";
 var substring = str.substr(2, 3);
 document.writeln("This is the result of the method substr: " +  substring);
 
 
-// case 2 :  create substring with substring method
+// case 2:  create substring with the substring method
 //!different!!!
+
 var str = "Hello world";
 var substring = str.substring(2, 3);
 document.writeln((document.getElementById("break").innerHTML = "<br> <hr>")
