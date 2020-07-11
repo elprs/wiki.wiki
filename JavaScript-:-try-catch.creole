@@ -1,0 +1,24 @@
+// Error handling : try catch
+
+function TestTry() {
+    alert("method run successfully");
+};
+
+try {
+    TestTry();
+
+    // invalid calls, functions or methods in the code
+
+    TestT();
+}
+catch (exception) {
+
+    // determine whether or not the browser is IE on Firefox
+
+    if (exception.description == null) {
+        alert("These was an error int he code. The details are \n " + exception.message)
+    }
+    else {
+        alert("These was an error int he code. The details are \n " + exception.description)
+    };
+}
