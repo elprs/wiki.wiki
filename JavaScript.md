@@ -4,3 +4,4 @@
 * [JavaScript : undefined & null](https://github.com/elprs/wiki/wiki/JavaScript-:-undefined-&-null)
 * [JavaScript : number formatting](https://github.com/elprs/wiki/wiki/JavaScript-:-number-formatting)
 * [JavaScript : math objects](https://github.com/elprs/wiki/wiki/JavaScript-:-math-objects)
+* [JavaScript : dates](https://github.com/elprs/wiki/wiki/JavaScript-:-dates)
