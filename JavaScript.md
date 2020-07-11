@@ -12,3 +12,4 @@
 * [JavaScript : throw statement](https://github.com/elprs/wiki/wiki/JavaScript-:-throw-statement)
 * [JavaScript : timers](https://github.com/elprs/wiki/wiki/JavaScript-:-timers)
 * [JavaScript : debugging with stack](https://github.com/elprs/wiki/wiki/JavaScript-:-debugging-with-stack)
+* [JavaScript : encode decode](https://github.com/elprs/wiki/wiki/JavaScript-:-encode-decode)
