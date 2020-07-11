@@ -3,7 +3,9 @@
 var str = 'this is a sample string';
 
 // Case 1: Use of literal string
+
 var regex = /Sample/i; 
+
 // /i means that it will be case insensitive, Thus in this example will look both for 'sample' and 'Sample' in the string
 
 // Case 2: Use of the regex object
