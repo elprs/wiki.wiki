@@ -1,0 +1,19 @@
+// learn about undefined
+
+var x; 
+if (typeof (x) === 'undefined') {
+    alert('x is undefined');
+}
+else {
+    alert('x = ' + x + ' ' + typeof (x));
+}
+
+
+// learn about null
+
+x = {};
+x = null;
+
+// null takes the value and stripped it right out
+
+alert("x = "  + x + "; x is of type " + typeof (x));
