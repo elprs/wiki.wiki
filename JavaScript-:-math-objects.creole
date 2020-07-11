@@ -1,0 +1,11 @@
+// learn about math objects
+// Math.floor() always rounds it down. 
+
+function rollDice() {
+    var num1 = Math.floor((Math.random() * 6) + 1);
+    var num2 = Math.floor((Math.random() * 6) + 1);
+    var results = document.getElementById("div2");
+    results.innerHTML = "Die number : " + num1 + " " + num2 + "<br> <hr>";
+};
+
+rollDice();
