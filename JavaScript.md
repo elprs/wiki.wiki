@@ -1,1 +1,1 @@
-* JavaScript - string formating
+* [JavaScript : String formatting](https://github.com/elprs/wiki/wiki/JavaScript-:-string-formatting)
