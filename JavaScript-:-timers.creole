@@ -1,0 +1,27 @@
+var timeoutID;
+
+function delayAlert() {
+    timeoutID = window.setTimeout(slowAlert, 2000);
+}
+
+function slowAlert() {
+    alert("That was really slow");
+}
+
+function cancelAlert() {
+    window.clearTimeout(timeoutID);
+    alert("Alert cancelled");
+}
+
+// gives the current time on the browser
+
+
+var int = window.setInterval(function () {
+    clock(), 1000
+});
+
+function clock() {
+    var myDate = new Date();
+    var myTime = myDate.toLocaleTimeString();
+    document.getElementById("clock").value = myTime;
+};
