@@ -5,3 +5,4 @@
 * [JavaScript : number formatting](https://github.com/elprs/wiki/wiki/JavaScript-:-number-formatting)
 * [JavaScript : math objects](https://github.com/elprs/wiki/wiki/JavaScript-:-math-objects)
 * [JavaScript : dates](https://github.com/elprs/wiki/wiki/JavaScript-:-dates)
+* [JavaScript : dates](https://github.com/elprs/wiki/wiki/JavaScript-:-nesting-for)
