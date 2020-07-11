@@ -1,0 +1,30 @@
+// learn dates
+
+ // create a date O that will act as a snapshot in time
+
+var today = new Date();
+var anniversary = new Date("February 21, 1995 05:00:00");
+var birthday = new Date(1960, 12, 12);
+
+// formating
+
+document.writeln("This is the result of creating a standard Date object  " + today.toString()
+    + "<br>");
+document.writeln("This is the result of using GMString  " + anniversary.toGMTString()
+    + "<br>");
+document.writeln("This is the result of using UTCstring  " + anniversary.toUTCString()
+    + "<br>");
+document.writeln("This is the result of using UTCstring  " + birthday.toLocaleDateString()
+    + "<br>");
+
+// getting specific info
+
+document.writeln("This is the day: " + today.getDay() + "<br>");
+document.writeln("This is the milisecs: " + today.getMilliseconds() + "<br>");
+
+// setting specific info 
+
+birthday.setYear(1972);
+document.writeln("This is the new date : " + birthday.toLocaleDateString() + "<br>  <hr>");
+
+
