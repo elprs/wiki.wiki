@@ -17,3 +17,8 @@ This is a library for solved problems and sort-cuts to modular code.
 * ## C#
 * ## SQL
 
+***
+
+### HowTo General
+* ## [set up wiki](https://openclassrooms.com/en/courses/3975796-contribute-to-open-source-on-github/3985031-learn-the-markdown-language)
+
