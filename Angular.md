@@ -1,1 +1,1 @@
-test
+* [JavaScript : encode decode](https://github.com/elprs/wiki/wiki/JavaScript-:-encode-decode)
