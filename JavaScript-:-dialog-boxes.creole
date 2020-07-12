@@ -1,0 +1,28 @@
+
+// Javascript : dialog boxes
+
+function myAlert() {
+    alert("this is a alert");
+}
+
+function myPromt() {
+    var food = prompt("What is your favorite food?", "BBQ");
+
+    if (food) {
+        alert("you said" + " " + food);
+    }
+    else {
+        alert("no value was entered");
+    }
+}
+
+function myConfirm() {
+    var result = confirm("Continue?");
+
+    if (result) {
+        alert("you said yes");
+    }
+    else {
+        alert("we do not continue");
+    }
+}
