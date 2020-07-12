@@ -1,0 +1,28 @@
+// the component decorator needs to be imported 
+
+import { Component, OnInit } from '@angular/core';
+
+// once imported, the component decorator needs to be configured like this: @component({ // code: minimum a 'selector' and a 'template'  }) so angular can do sth with it 
+
+@Component({
+
+// unique selector 
+
+  selector: 'app-warning-alert',
+
+// inline or extrenal template can be used 
+
+  templateUrl: './warning-alert.component.html',
+  styleUrls: ['./warning-alert.component.css']
+})
+
+// the class needs to be exported with the @component() (decorator) as configured above
+
+export class WaringAlertComponent implements OnInit {
+
+  constructor() { }
+
+  ngOnInit(): void {
+  }
+
+}
