@@ -14,3 +14,4 @@
 * [JavaScript : debugging with stack](https://github.com/elprs/wiki/wiki/JavaScript-:-debugging-with-stack)
 * [JavaScript : encode decode](https://github.com/elprs/wiki/wiki/JavaScript-:-encode-decode)
 * [JavaScript : Detect Browser&Screen Dimensions](https://github.com/elprs/wiki/wiki/JavaScript-:-Detect-Browser&Screen-Dimensions)
+* [JavaScript : Dialog boxes](https://github.com/elprs/wiki/wiki/JavaScript-:-dialog-boxes)
