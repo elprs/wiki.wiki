@@ -1,32 +1,68 @@
 // the component decorator needs to be imported 
 
-import { Component, OnInit } from '@angular/core';
+{{{import { Component, OnInit } from '@angular/core';}}}
 
 // once imported, the component decorator needs to be configured like this: @component({ // code: minimum a 'selector' and a 'template'  }) so angular can do sth with it 
 
-@Component({
+{{{@Component({}}}
 
 // unique selector 
 
-  selector: 'app-warning-alert',
+{{{  selector: 'app-warning-alert',}}}
 
 // inline or extrenal template can be used 
 
-  templateUrl: './warning-alert.component.html',
+ {{{ templateUrl: './warning-alert.component.html',}}}
 
 // internal template example : 
 // templateURl : `<p> some text here </p>`
 
-  styleUrls: ['./warning-alert.component.css']
-})
+ {{{ styleUrls: ['./warning-alert.component.css']}}}
+{{{})}}}
 
 // the class needs to be exported with the @component() (decorator) as configured above
 
-export class WaringAlertComponent implements OnInit {
+{{{export class WaringAlertComponent implements OnInit {}}}
 
-  constructor() { }
+{{{  constructor() { }}}}
 
-  ngOnInit(): void {
-  }
+{{{  ngOnInit(): void {}}}
+{{{  }}}}
 
-}
+{{{}}}}
+
+// add it to app.module.ts 
+//e.g/:
+
+{{{
+// In module we tell angular which pieces belong to our app
+
+import { BrowserModule } from '@angular/platform-browser';
+import { NgModule } from '@angular/core';
+import { FormsModule } from '@angular/forms';
+// import { HttpModule } from '@angular/http';
+import { AppComponent } from './app.component';
+import { ServerComponent } from './server/server.component';
+import { ServersComponent } from './servers/servers.component';
+import { WarningAlertComponent } from './warning-alert/warning-alert.component';
+import { SuccessAlertComponent } from './success-alert/success.component';
+
+@NgModule({
+  declarations: [
+    AppComponent,
+    ServerComponent,
+    ServersComponent,
+    WarningAlertComponent,
+    SuccessAlertComponent
+  ],
+  imports: [
+    BrowserModule,
+    FormsModule// ,
+    // HttpModule
+  ],
+  providers: [],
+  bootstrap: [AppComponent] // lists all the components which should be known to angular
+  // at the point of time it analyses our html file
+})
+export class AppModule { }
+}}}
