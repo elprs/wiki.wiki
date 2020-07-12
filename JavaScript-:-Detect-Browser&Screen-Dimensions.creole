@@ -1,0 +1,13 @@
+
+// JavaScript – How to Detect a User's Browser and Screen Dimensions
+
+function detectDimentions() {
+    var screenSize = "screen size : width - " + window.screen.availWidth + "<br>" +
+        " height - " + window.screen.availHeight + "<br>";
+    var windowSize = "window size : width - " + window.innerWidth + "<br>" +
+        " height - " +  window.innerHeight + "<br>";
+    var result = screenSize + windowSize;
+    document.getElementById('mySpan').innerHTML = result;
+
+}
+
