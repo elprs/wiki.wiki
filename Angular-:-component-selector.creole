@@ -1,0 +1,17 @@
+
+@Component({
+
+  // 1. selected by component
+
+  selector : 'app-servers',
+
+  // 2. selected by attribute:
+  // selector : '[app-servers]',
+  // 3. selector by class:
+  // selector : '.app-servers'
+
+  template: `<app-server></app-server>
+           <!-- with the use of \` and not  \' i can add more html code here -->
+        <app-server></app-server>`,
+  styleUrls: ['./servers.component.css']
+})
