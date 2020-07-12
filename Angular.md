@@ -1,1 +1,1 @@
-* [JavaScript : encode decode](https://github.com/elprs/wiki/wiki/JavaScript-:-encode-decode)
+* [Angular : component selector](https://github.com/elprs/wiki/wiki/Angular-:-component-selector)
