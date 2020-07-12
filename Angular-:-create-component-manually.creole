@@ -13,6 +13,10 @@ import { Component, OnInit } from '@angular/core';
 // inline or extrenal template can be used 
 
   templateUrl: './warning-alert.component.html',
+
+// internal template example : 
+// templateURl : `<p> some text here </p>`
+
   styleUrls: ['./warning-alert.component.css']
 })
 
