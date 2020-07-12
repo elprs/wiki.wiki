@@ -13,6 +13,8 @@
 
   // selector : '.app-servers'
 
+//rest of code
+
   template: `<app-server></app-server>
            <!-- with the use of \` and not  \' i can add more html code here -->
         <app-server></app-server>`,
