@@ -4,6 +4,7 @@
 * [Angular : add to app component](https://github.com/elprs/wiki/wiki/Angular-:-add-to-app-component)
 * [Angular : data binding](https://github.com/elprs/wiki/wiki/Angular-:-data-binding)
 * [Angular : string interpolation](https://github.com/elprs/wiki/wiki/Angular-:-string-interpolation)
+* [Angular : property binding](https://github.com/elprs/wiki/wiki/Angular-:-property-binding)
 
 
 
