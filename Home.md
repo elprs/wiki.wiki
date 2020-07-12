@@ -6,7 +6,7 @@ This is a library for solved problems and sort-cuts to modular code.
 ### Front-End
 * [JavaScript](https://github.com/elprs/wiki/wiki/JavaScript)
 * JQuery
-* Angular
+* [Angular](https://github.com/elprs/wiki/wiki/Angular)
 * HTML
 * CSS
 * Bootstrap
