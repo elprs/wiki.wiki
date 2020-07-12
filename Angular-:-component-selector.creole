@@ -6,8 +6,11 @@
   selector : 'app-servers',
 
   // 2. selected by attribute:
+
   // selector : '[app-servers]',
+
   // 3. selector by class:
+
   // selector : '.app-servers'
 
   template: `<app-server></app-server>
