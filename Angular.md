@@ -2,6 +2,8 @@
 * [Angular : create component manually](https://github.com/elprs/wiki/wiki/Angular-:-create-component-manually)
 * [Angular : generate component](https://github.com/elprs/wiki/wiki/Angular-:-generate-component)
 * [Angular : add to app component](https://github.com/elprs/wiki/wiki/Angular-:-add-to-app-component)
+* [Angular : data binding](https://github.com/elprs/wiki/wiki/Angular-:-data-binding)
+
 
 
 
