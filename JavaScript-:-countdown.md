@@ -1,6 +1,12 @@
 // down from 10 
 
 ```
+
+HTML: 
+REDIRECT in <span id="counter">10</span> second(s)
+
+
+JS: 
 setInterval(function () { countDown(); }, 1000);
 function countDown() {
     var count = document.getElementById("counter");
