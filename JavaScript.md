@@ -16,3 +16,4 @@
 * [JavaScript : Detect Browser&Screen Dimensions](https://github.com/elprs/wiki/wiki/JavaScript-:-Detect-Browser&Screen-Dimensions)
 * [JavaScript : Dialog boxes](https://github.com/elprs/wiki/wiki/JavaScript-:-dialog-boxes)
 * [JavaScript : Arithmetic functions](https://github.com/elprs/wiki/wiki/JavaScript-:-Arithmetic-functions)
+* [JavaScript : style property](https://github.com/elprs/wiki/wiki/JavaScript-:-style-property)
