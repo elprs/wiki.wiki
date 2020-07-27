@@ -47,6 +47,7 @@ HTML:
 </head>
 <body>
 
+  
     <div id="outputDiv" style="height: 100px; border: 1px solid;"></div>
     <form action="/" method="post"
           id="input"
@@ -91,7 +92,6 @@ HTML:
 
 JS: 
 
-
 function formProcess() {
     var capture = document.forms["input"]["fname"].value + '<br>';
     capture += document.forms["input"]["color"].value + '<br>';
@@ -104,8 +104,7 @@ function formProcess() {
     }
 
     document.getElementById("outputDiv").innerHTML = capture; 
-    }
+ }
 
-}
 
 ```
