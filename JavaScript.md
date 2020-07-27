@@ -1,4 +1,5 @@
 * [JavaScript : String formatting](https://github.com/elprs/wiki/wiki/JavaScript-:-string-formatting)
+* [JavaScript : Create Thumbnails to a web page](https://github.com/elprs/wiki/wiki/JavaScript-:-create-thumbnails)
 * [JavaScript : Forms](https://github.com/elprs/wiki/wiki/JavaScript-:-forms)
 * [JavaScript : String processing](https://github.com/elprs/wiki/wiki/JavaScript-:-string-processing)
 * [JavaScript : regex](https://github.com/elprs/wiki/wiki/JavaScript-:-regex)
