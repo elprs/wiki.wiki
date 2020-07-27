@@ -32,3 +32,80 @@ function createElements() {
     }
 }
 ```
+
+// Capture data
+
+```
+
+HTML:
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+</head>
+<body>
+
+    <div id="outputDiv" style="height: 100px; border: 1px solid;"></div>
+    <form action="/" method="post"
+          id="input"
+          name="myForm"
+          enctype="multipart/form-data"
+          onsubmit="return false">
+        <p>Name: 
+            <input type="text" name="fname" id="fname" />
+        </p>
+        <p>Color: 
+            <input type="color" name="color" id="color" />
+        </p>
+        <p>IceCream: 
+            <select  name="IceCream" id="iceCream">
+                <option>Vanilla</option>
+                <option>Chocolate</option>
+                <option>Strawberry</option>
+            </select>
+        </p>
+        <p>Call me?
+            <label>
+                <input type="radio" name="callme" value="Yes" id="callme_0" />
+                Yes
+            </label>
+            <label>
+                <input type="radio" name="callme" value="No" id="callme_1" />
+                No
+            </label>
+            <br />
+            <br />
+            <input type="submit" name="name" value="OK" 
+                   onclick="formProcess()"/>
+        </p>
+    </form>
+    <script src="Script7.js"></script>
+</body>
+</html>
+
+
+
+
+
+JS: 
+
+
+function formProcess() {
+    var capture = document.forms["input"]["fname"].value + '<br>';
+    capture += document.forms["input"]["color"].value + '<br>';
+    capture += document.forms["input"]["iceCream"].value + '<br>';
+    if (document.forms["input"]["callme_0"].checked) {
+        capture += document.forms["input"]["callme_0"].value + '<br>';
+    }
+    else {
+        capture += document.forms["input"]["callme_1"].value + '<br>';
+    }
+
+    document.getElementById("outputDiv").innerHTML = capture; 
+    }
+
+}
+
+```
