@@ -1,4 +1,4 @@
-// form
+// form: filling with data
 
 ```
 function formIt() {
@@ -15,7 +15,7 @@ function formIt() {
     }
 }
 ```
-
+// creating a form with JS
 ```
 function createElements() {
     var btn = document.createElement("button");
