@@ -8,7 +8,6 @@ import {Directive, Renderer2 , OnInit, ElementRef, HostBinding, HostListener, In
 	selector: '[appBasic]' 
 }}
 export class BasicDirective implements OnInit {
-====>>>> 
 @Input() defaultColor: string = 'transparent;'
 @Input() basicColor: string = 'blue;'
 @HostBinding('style.backgroundColor') backgroundColorPropertyThatICreate :string = this.defaultColor; 
