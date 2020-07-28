@@ -2,6 +2,7 @@
 * [Angular : 2 way binding](https://github.com/elprs/wiki/wiki/Angular-:-2-way-binding)
 * [Angular : Directives](https://github.com/elprs/wiki/wiki/Angular-:-directives)
 * [Angular : attribute-Directives](https://github.com/elprs/wiki/wiki/Angular-:-Attribute-Directives)
+* [Angular : Custom Directives](https://github.com/elprs/wiki/wiki/Angular-:-custom-Directives)
 * [Angular : structural-Directives](https://github.com/elprs/wiki/wiki/Angular-:-Structural-directives)
 * [Angular : Select element by attribute](https://github.com/elprs/wiki/wiki/Angular-:-Select-element-by-attribute)
 * [Angular : Binding to Custom properties](https://github.com/elprs/wiki/wiki/Angular-:-Binding-to-Custom-properties)
