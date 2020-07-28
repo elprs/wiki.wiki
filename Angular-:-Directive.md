@@ -2,6 +2,10 @@
 * [Angular : attribute-Directives](https://github.com/elprs/wiki/wiki/Angular-:-Attribute-Directives)
 * [Angular : Custom Directives](https://github.com/elprs/wiki/wiki/Angular-:-custom-Directives)
 * [Angular : structural-Directives](https://github.com/elprs/wiki/wiki/Angular-:-Structural-directives)
+* [Angular : @HostBinding](https://github.com/elprs/wiki/wiki/Angular-:-@HostBinding)
+
+* [Angular : Use of renderer](https://github.com/elprs/wiki/wiki/Angular-:-Use-of-renderer)
+* [Angular : @HostListener](https://github.com/elprs/wiki/wiki/Angular-:-@HostListener)
 
 
 
