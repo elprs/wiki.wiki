@@ -40,7 +40,7 @@ export class ServerComponent {
 ==> It is really added or removed to or from the DOM. when it is removed it is just not there. 
 
 
-// // DIRECTIVES: STYLING ELEMENTS DYNAMICALLY : ngStyle 
+### // // DIRECTIVES: STYLING ELEMENTS DYNAMICALLY : ngStyle 
 
 Attribute directives don't add or remove elements. they only change the element they were placed on. 
 ngStyle build in directory : we need to give it some configuration to do something, that is why we will use property binding on this
