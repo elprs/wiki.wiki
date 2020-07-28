@@ -14,6 +14,15 @@
 
 ### Custom pipe
 
+ 3 steps: 
+
+a)add this pipe decorator,
+b) make sure you have the transform method possibly enforced by adding the PipeTransform interface.
+c) by adding your pipe to the declarations array in your app module
+
+
+
+
 
 shorten.pipe.ts:
 
