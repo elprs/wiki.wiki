@@ -4,6 +4,8 @@
 * [Angular : 2 way binding](https://github.com/elprs/wiki/wiki/Angular-:-2-way-binding)
 * [Angular : string interpolation](https://github.com/elprs/wiki/wiki/Angular-:-string-interpolation)
 * [Angular : property binding](https://github.com/elprs/wiki/wiki/Angular-:-property-binding)
+* [Angular : @HostBinding](https://github.com/elprs/wiki/wiki/Angular-:-@HostBinding)
+
 
 // typeScript(business logic) <=======> template(what users sees)
 // e.g.  :
