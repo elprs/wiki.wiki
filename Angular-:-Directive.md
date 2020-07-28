@@ -13,7 +13,7 @@ eg:
 html
 
 ```
-<p> appTurnGreen> green bacakground on ! </p>
+<p appTurnGreen> green bacakground on ! </p>
 ```
 
 ```
