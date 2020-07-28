@@ -17,6 +17,7 @@
 * [Angular : property alias](https://github.com/elprs/wiki/wiki/Angular-:-property-alias)
 * [Angular : Use of renderer](https://github.com/elprs/wiki/wiki/Angular-:-Use-of-renderer)
 * [Angular : @HostListener](https://github.com/elprs/wiki/wiki/Angular-:-@HostListener)
+* [Angular : Pipes](https://github.com/elprs/wiki/wiki/Angular-:-Pipes)
 
 
 
