@@ -16,13 +16,13 @@ ts parent component
 
 ```
 
-html parent
+HTML parent
 
 ```
 // child selector called in parent html
 <app-child-component
 	*ngFor = "let childElement of childElements"
-	[element] = "childElemet">
+	[element] = "childElement">
 </app-child-compoment> 
 ...
 
