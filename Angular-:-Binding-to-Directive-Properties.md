@@ -10,7 +10,7 @@ import {Directive, Renderer2 , OnInit, ElementRef, HostBinding, HostListener, In
 export class BasicDirective implements OnInit {
 @Input() defaultColor: string = 'transparent;'
 @Input() basicColor: string = 'blue;'
-@HostBinding('style.backgroundColor') backgroundColorPropertyThatICreate :string = this.defaultColor; 
+@HostBinding('style.backgroundColor') backgroundColorPropertyThatICreate :string; 
 
 	constructor(private elementReference : ElementRef, private rendered : Renderer2 ) 
 	{}
