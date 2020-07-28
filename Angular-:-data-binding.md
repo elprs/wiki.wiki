@@ -23,3 +23,55 @@
 
 
 //check for its title separately at the main menu 
+
+
+
+
+// DATA BINDING 
+Data binding: communication ts-html 
+
+Output data: string interpolation ( {{data}} ) 
+			 property binding     ( [property] = "data" ) 
+
+React to user events: e.g. user clicks button => we trigger sth in ts code
+
+// =====================================
+
+
+// declare variables in ts class
+// let't  say that serverStatus is returned through a function 
+
+
+```
+export class ServerComponent {
+	serverID : number = 10; 
+	serverStatus: string = 'offline'; 
+	allowNewServer = false; 
+
+	getServerStatus(){
+	return this.serverStatus; 
+	}
+}
+
+```
+```
+
+String insterpollation in html: <p> {{ 'server'}} with ID {{serverID }} is {{ getServerStatus () }} </ p> 
+
+```
+property binding
+
+```
+
+html: 
+
+<button
+	class="btn btn-primary"
+	[disabled]="!allowNewServer"> Add server
+</button> 
+<p>
+[innerText]= "allowNewServer"
+</p>
+```
+// =====================================
+
