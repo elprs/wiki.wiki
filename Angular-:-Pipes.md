@@ -12,7 +12,7 @@
 
 
 
-### // custom pipe
+### Custom pipe
 
 
 shorten.pipe.ts:
