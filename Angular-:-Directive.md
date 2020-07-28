@@ -1,4 +1,10 @@
 
+* [Angular : attribute-Directives](https://github.com/elprs/wiki/wiki/Angular-:-Attribute-Directives)
+* [Angular : Custom Directives](https://github.com/elprs/wiki/wiki/Angular-:-custom-Directives)
+* [Angular : structural-Directives](https://github.com/elprs/wiki/wiki/Angular-:-Structural-directives)
+
+
+
 # // DIRECTIVES
 
 components: are directives with a template ( added by the use of their selector <selector-name></selector-name> )
