@@ -1,3 +1,6 @@
+Now why is it a better approach? Angular is not limited to running in the browser here,
+ it for example also works with service workers and these are environments where you might not have access to the DOM.
+So if you try to change the DOM  by directly accessing the native element and the style of this element, you might get an error in some circumstances.
 
 name.directive.ts
 ```
