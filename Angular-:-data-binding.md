@@ -6,6 +6,9 @@
 * [Angular : property binding](https://github.com/elprs/wiki/wiki/Angular-:-property-binding)
 * [Angular : @HostBinding](https://github.com/elprs/wiki/wiki/Angular-:-@HostBinding)
 
+* [Angular : Use of renderer](https://github.com/elprs/wiki/wiki/Angular-:-Use-of-renderer)
+* [Angular : @HostListener](https://github.com/elprs/wiki/wiki/Angular-:-@HostListener)
+
 
 // typeScript(business logic) <=======> template(what users sees)
 // e.g.  :
