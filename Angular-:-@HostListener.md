@@ -1,6 +1,7 @@
 
 
 ### We need to react to some events occurring on the element the directive sits on
+from the user or any event
 
 ```
 
