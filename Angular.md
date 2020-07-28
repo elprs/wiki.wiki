@@ -15,6 +15,9 @@
 * [Angular : react to events](https://github.com/elprs/wiki/wiki/Angular-:-react-to-events)
 * [Angular : flow](https://github.com/elprs/wiki/wiki/Angular-:-flow)
 * [Angular : property alias](https://github.com/elprs/wiki/wiki/Angular-:-property-alias)
+* [Angular : Use of renderer](https://github.com/elprs/wiki/wiki/Angular-:-Use-of-renderer)
+
+
 
 
 
