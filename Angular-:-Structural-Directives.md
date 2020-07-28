@@ -29,3 +29,26 @@ html:
 	</div>
 
 ```
+
+
+// DIRECTIVES:  ngSwitch
+
+html 
+
+```
+<div [ngSwitch]="value">
+	<p *ngSwitchCase="5"> Value is 5 </p>
+	<p *ngSwitchCase="6"> Value is 6 </p>
+	<p *ngSwitchCase="7"> Value is 7 </p>
+	<p *ngSwitchDefault> Value is default </p>
+</div>
+
+
+```
+app.component.ts: 
+
+```
+export clas...
+value = 5; 
+
+```
