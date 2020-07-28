@@ -23,7 +23,7 @@ export class BasicDirective implements OnInit {
 	we need to let angular know we have a new directive: 
 	app.module.ts: 
 
-	```
+```
 	import {BasicDirective} ... 
 	...
 	declarations: [
