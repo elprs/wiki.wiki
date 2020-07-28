@@ -94,7 +94,7 @@ export class ShortenPipe implements PipeTransform { // A good practice to implem
 app.component.html:
 
 ```
-{{server.propertyExample | shorten }}
+{{server.propertyExample | shorten: 10 }} //and of course I could chain more arguments if needed with more ':' 
 
 ```
 
