@@ -57,9 +57,45 @@ ShortenPipe,
 ...]
 ```
 
-app.component.ts:
+app.component.html:
 
 ```
 {{server.propertyExample | shorten }}
 
 ```
+
+
+
+### Parametrizing the pipe
+
+shorten.pipe.ts:
+
+```
+
+
+@Pipe({
+	name: 'shorten'  // This is the name of the pipe
+})
+
+import { PipeTransform } from "@angular/core"; 
+
+export class ShortenPipe implements PipeTransform { // A good practice to implement the PipeTransform interface
+	transform(value: any, limit: number) {
+	if(value.lenth > limit){
+		return value.substr(0, 10) + ' ...'; 
+	}
+	else{
+		return value.substr(0, 10); 
+	}
+	}
+}
+```
+
+app.component.html:
+
+```
+{{server.propertyExample | shorten }}
+
+```
+
+
