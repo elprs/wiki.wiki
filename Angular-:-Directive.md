@@ -8,6 +8,7 @@ Great ways to bind inside a directive:
 * [Angular : @HostBinding](https://github.com/elprs/wiki/wiki/Angular-:-@HostBinding)
 * [Angular : Use of renderer](https://github.com/elprs/wiki/wiki/Angular-:-Use-of-renderer)
 * [Angular : @HostListener](https://github.com/elprs/wiki/wiki/Angular-:-@HostListener)
+* [Angular : Binding to Directive Properties](https://github.com/elprs/wiki/wiki/Angular-:-Binding-to-Directive-Properties)
 
 
 
