@@ -14,7 +14,7 @@ export class BasicDirective implements OnInit {
 		// I will not initialise it in the contstructor although is an option, but in the onInit as this is the best practise. 
 	}
 
-	ngOnInit(){
+=====>>> ngOnInit(){
  		this.renderer.setStyle(this.elementReference.nativeElement, 'backgroundColor',  'blue'); 
 	}
 
