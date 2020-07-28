@@ -9,3 +9,48 @@
 
 ### Chain pipes
 // additional parameters:  you could pass it by adding another ':' colon and then the second parameter.
+
+
+
+### // custom pipe
+
+
+shorten.pipe.ts:
+
+```
+@Pipe({
+	name: 'shorten'  // This is the name of the pipe
+})
+
+import { PipeTransform } from "@angular/core"; 
+
+export class ShortenPipe implements PipeTransform { // A good practice to implement the PipeTransform interface
+	transform(value: any) {
+	if(value.lenth > 10){
+		return value.substr(0, 10) + ' ...'; 
+	}
+	else{
+		return value.substr(0, 10); 
+	}
+	}
+}
+
+```
+app.module.ts
+
+
+```
+import { ShortenPipe } from './shorten.pipe';
+...
+
+declarations: [
+ShortenPipe,
+...]
+```
+
+app.component.ts:
+
+```
+{{server.propertyExample | shorten }}
+
+```
