@@ -1,4 +1,5 @@
 * [Angular : component selector](https://github.com/elprs/wiki/wiki/Angular-:-component-selector)
+* [Angular : 2 way binding](https://github.com/elprs/wiki/wiki/Angular-:-2-way-binding)
 * [Angular : Directives](https://github.com/elprs/wiki/wiki/Angular-:-directive)
 * [Angular : Select element by attribute](https://github.com/elprs/wiki/wiki/Angular-:-Select-element-by-attribute)
 
