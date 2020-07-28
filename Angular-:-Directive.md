@@ -158,3 +158,35 @@ app.component.html with index use
 ```
 
 
+### // DIrectives: build-in structural directive : ngIf - else
+
+ts:
+
+
+```
+...
+serverCreated = false ; 
+...
+
+onCreateSErver(){
+	this.serverCreated = true;
+	...
+}
+```
+
+html:
+
+```
+
+<p *ngIf="serverCreated; else noServer"> Server Created{{serverName }}</p>
+// we want to show this paragraph only if ngIf is not true: 
+<ng-template #noServer >
+ <p *ngIf="serverCreated"> No Server Created</p>
+ </ng-template>
+
+
+```\
+
+// in inspector  you see kind of the hook which Angular created to know where this should be entered.
+// But the important thing is it's really added or removed to or from the DOM. 
+
