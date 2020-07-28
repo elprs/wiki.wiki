@@ -77,6 +77,18 @@ html:
 
 
 
+### // DATA BINDING : all 4 forms working together
 
+html: 
+```
+<input
+	type="text"
+	[(ngModel)]="serverName"> 
+<button
+	[disabled]="!allowNewServer";
+	(click)="onCreateServer()"> Add server </button>
+	<p> {{ serverCreationStatus }} </p> 
+
+```
 
 
