@@ -1,11 +1,17 @@
 // data binding  = communication
+
+* [Angular : Binding to Custom properties](https://github.com/elprs/wiki/wiki/Angular-:-Binding-to-Custom-properties)
+* [Angular : 2 way binding](https://github.com/elprs/wiki/wiki/Angular-:-2-way-binding)
+* [Angular : string interpolation](https://github.com/elprs/wiki/wiki/Angular-:-string-interpolation)
+* [Angular : property binding](https://github.com/elprs/wiki/wiki/Angular-:-property-binding)
+
 // typeScript(business logic) <=======> template(what users sees)
 // e.g.  :
-* * * 1. * * //output data
-* * * 1. * * //string interpolation : {{data}}
-* * * 1. * * //prpperty binding :  [property] = "data"
-* * * 1. * * // react to user events
-* * * 1. * * //combine 2 way binding
+output data
+string interpolation : {{data}}
+prpperty binding :  [property] = "data"
+react to user events
+combine 2 way binding
 
 // string interpolation VS property binding 
 //but never mix them! 
