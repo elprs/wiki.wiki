@@ -9,10 +9,10 @@ export class ChildElementComponent ...
 
 ```
 
-ts parent component
+HTML child
 
 ```
-
+// using the variable **element** in here
 
 ```
 
