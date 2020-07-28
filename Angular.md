@@ -2,7 +2,7 @@
 * [Angular : 2 way binding](https://github.com/elprs/wiki/wiki/Angular-:-2-way-binding)
 * [Angular : Directives](https://github.com/elprs/wiki/wiki/Angular-:-directive)
 * [Angular : Select element by attribute](https://github.com/elprs/wiki/wiki/Angular-:-Select-element-by-attribute)
-
+* [Angular : Binding to Custom properties](https://github.com/elprs/wiki/wiki/Angular-:-Binding-to-Custom-properties)
 * [Angular : create component manually](https://github.com/elprs/wiki/wiki/Angular-:-create-component-manually)
 * [Angular : generate component](https://github.com/elprs/wiki/wiki/Angular-:-generate-component)
 * [Angular : add to app component](https://github.com/elprs/wiki/wiki/Angular-:-add-to-app-component)
