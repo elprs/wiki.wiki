@@ -145,7 +145,7 @@ app.component.html with index use
 ```
 
  <div
- 	*ngFor="let logItem of log;  **let i = index;** "
+ 	*ngFor="let logItem of log; _ let i = index; _"
  	[ngStyle]= "{backgroundColor: i >= 4 ? 'blue' : 'transparent' } "
  	[ngCLass]="{'white-text': logItem >= 5 } "
  	>
