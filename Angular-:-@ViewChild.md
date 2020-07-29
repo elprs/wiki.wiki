@@ -1,6 +1,6 @@
 
-Now there is also another way of getting access to local references or to any element actually directly Now there is also another way of getting access to local references or to any element actually directly
-sometimes you want to get access before we call the method and there is a nice old decorator we sometimes you want to get access before we call the method and there is a nice old decorator.
+Now there is also another way of getting access to local references or to any element actually directly 
+sometimes you want to get access before we call the method and there is a nice old decorator 
 
 
 html
