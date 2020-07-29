@@ -5,6 +5,8 @@
 * [Angular : string interpolation](https://github.com/elprs/wiki/wiki/Angular-:-string-interpolation)
 * [Angular : property binding](https://github.com/elprs/wiki/wiki/Angular-:-property-binding)
 
+Binding to Custom Events
+
 
 
 // typeScript(business logic) <=======> template(what users sees)
