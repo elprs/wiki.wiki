@@ -5,7 +5,7 @@ instead for 2 way binding
 local references : 
 you can use them everywhere in your template but important, only there, not inside your TypeScript code, only in the template.
 
-
+ local reference in templates === is Template Reference Variable. The template reference variable is referred to as a DOM element within a template i.e. same as a local reference.
 
 html
 
