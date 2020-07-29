@@ -1,6 +1,13 @@
 ### //Binding to Custom properties
 Here we are passing data from a component down to a component that is implementing the first. 
 
+ts parentcomponent
+
+```
+// childElements : [{type: 'server', name: 'test1', content: 'testContent1'}] ;
+
+```
+
 ts child component
 
 ```
@@ -13,7 +20,7 @@ export class ChildElementComponent ...
 HTML child
 
 ```
-// using the variable **element** in here
+// using the variable **element** in here. eg {{element.name}}
 
 ```
 
