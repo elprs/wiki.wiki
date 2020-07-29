@@ -6,8 +6,7 @@
 * [Angular : property binding](https://github.com/elprs/wiki/wiki/Angular-:-property-binding)
 * [Angular : Binding to Custom Events](https://github.com/elprs/wiki/wiki/Angular-:-Binding-to-Custom-Events)
 * [Angular : Using local reference in templates](https://github.com/elprs/wiki/wiki/Angular-:-Using-local-reference-in-templates)
-
-
+* [Angular : @ViewChild](https://github.com/elprs/wiki/wiki/Angular-:-@ViewChild)
 
 
 // typeScript(business logic) <=======> template(what users sees)
