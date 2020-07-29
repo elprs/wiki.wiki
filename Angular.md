@@ -2,8 +2,9 @@
 * [Angular : component](https://github.com/elprs/wiki/wiki/Angular-:-component)
 * [Angular : Directives](https://github.com/elprs/wiki/wiki/Angular-:-directive)
 
-* [Angular : Select element by attribute](https://github.com/elprs/wiki/wiki/Angular-:-Select-element-by-attribute)
+* [Angular : Select element by attribute](https://github.com/elprs/wiki/wiki/Angular-:-View-Encapsulation)
 
+* [Angular : View Encapsulation](https://github.com/elprs/wiki/wiki/Angular-:-Select-element-by-attribute)
 
 * [Angular : data binding](https://github.com/elprs/wiki/wiki/Angular-:-data-binding)
 * [Angular : react to events](https://github.com/elprs/wiki/wiki/Angular-:-react-to-events)
