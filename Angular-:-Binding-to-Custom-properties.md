@@ -1,4 +1,5 @@
-//Binding to Custom properties
+### //Binding to Custom properties
+Here we are passing data from a component down to a component that is implementing the first. 
 
 ts child component
 
