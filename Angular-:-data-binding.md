@@ -7,7 +7,7 @@
 * [Angular : Binding to Custom Events](https://github.com/elprs/wiki/wiki/Angular-:-Binding-to-Custom-Events)
 * [Angular : Using local reference in templates](https://github.com/elprs/wiki/wiki/Angular-:-Using-local-reference-in-templates)
 * [Angular : @ViewChild](https://github.com/elprs/wiki/wiki/Angular-:-@ViewChild)
-* [Angular : ng-content](https://github.com/elprs/wiki/wiki/Angular-:-ng--content)
+* [Angular : ng-content](https://github.com/elprs/wiki/wiki/Angular-:-ng-content)
 
 ng-content
 // typeScript(business logic) <=======> template(what users sees)
