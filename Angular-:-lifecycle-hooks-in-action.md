@@ -13,7 +13,10 @@ export class ... OnInit, OnChanges{ //implement the interfaces
 3 ====> ngOnInit(){
 ...
 }
-3 ====>
+4 ====> ngDoCheck(){
+}
+5 ====>
+6 ====>
 ...
 
 ```
