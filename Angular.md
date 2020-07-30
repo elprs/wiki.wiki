@@ -11,7 +11,7 @@
 * [Angular : flow](https://github.com/elprs/wiki/wiki/Angular-:-flow)
 * [Angular : property alias](https://github.com/elprs/wiki/wiki/Angular-:-property-alias)
 * [Angular : Pipes](https://github.com/elprs/wiki/wiki/Angular-:-Pipes)
-* [Angular : LifeHooks](https://github.com/elprs/wiki/wiki/Angular-:-LifeHooks)
+* [Angular : LifeCycleHooks](https://github.com/elprs/wiki/wiki/Angular-:-LifeCycleHooks)
 
 
 
